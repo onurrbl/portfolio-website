@@ -82,20 +82,35 @@
     <section id="projects" class="section projects-section">
       <h2>Projects</h2>
       <div class="cards-grid">
-        <article class="card">
-          <button class="secondary-btn"> Vue.js</button>
-          <button class="secondary-btn"> Django</button>
-          <br>
-          <div class="img-wrapper">
-
-            <img class="project_image" src="media/image.png" alt="">
+        <article class="card project-card" data-project="ecommerce" tabindex="0" role="button" aria-label="View Full Stack E-commerce Website details">
+          <div class="project-tags">
+            <span class="project-tag">Vue.js</span>
+            <span class="project-tag">Django</span>
           </div>
-          <h3>Portfolio Landing</h3>
-          <p>A responsive landing page with smooth animations and a professional visual style.</p>
+          <div class="img-wrapper">
+            <img class="project_image" src="media/image.png" alt="Full Stack E-commerce Website screenshot">
+          </div>
+          <div class="project-card-body">
+            <h3>Full Stack E-commerce Website</h3>
+            <p>E-commerce website with a modern design and a responsive layout.</p>
+            <span class="project-card-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
         </article>
-        <article class="card">
-          <h3>Dashboard UI</h3>
-          <p>A modern admin dashboard layout with cards, charts, and a clean analytics view.</p>
+        <article class="card project-card" data-project="filmlog" tabindex="0" role="button" aria-label="View Filmlog project details">
+          <div class="project-tags">
+            <span class="project-tag">React</span>
+            <span class="project-tag">MongoDB</span>
+            <span class="project-tag">Express</span>
+            <span class="project-tag">Node.js</span>
+          </div>
+          <div class="img-wrapper">
+            <img class="project_image" src="media/mern_stack_screenshot.png" alt="Filmlog app screenshot">
+          </div>
+          <div class="project-card-body">
+            <h3>Filmlog</h3>
+            <p>A full-stack film tracking app to log watched movies, build watchlists, discover titles, and share reviews.</p>
+            <span class="project-card-hint">View details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+          </div>
         </article>
       </div>
     </section>
@@ -106,6 +121,25 @@
       <a href="mailto:hello@example.com" class="primary-btn">Email Me</a>
     </section>
   </main>
+
+  <div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="project-modal-backdrop" data-close-modal></div>
+    <div class="project-modal-dialog" role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+      <button class="project-modal-close" type="button" aria-label="Close project details" data-close-modal>
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="project-modal-content">
+        <p class="project-modal-label">Project Details</p>
+        <h2 id="project-modal-title"></h2>
+        <div class="project-modal-stack"></div>
+        <div class="project-modal-description"></div>
+        <div class="project-modal-screenshots">
+          <h3>Screenshots</h3>
+          <div class="project-modal-gallery"></div>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
