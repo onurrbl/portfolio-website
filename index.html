@@ -4,20 +4,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio Website</title>
+  <meta name="description" content="Portfolio of Ibrahim Onur Erbil — full-stack developer specializing in React, Vue, Node.js, and modern web design.">
+  <meta name="author" content="Ibrahim Onur Erbil">
+  <meta name="theme-color" content="#2563eb">
+  <meta property="og:title" content="Ibrahim Onur Erbil | Full-stack Developer">
+  <meta property="og:description" content="Portfolio showcasing web development projects, experience, and technical skills.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://onurrbl.github.io/portfolio-website/media/foto-in-amsterdam.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Ibrahim Onur Erbil | Full-stack Developer</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
   <aside class="sidebar">
     <div class="sidebar-top">
-      <img src="media/foto-in-amsterdam.jpeg" alt="Profile photo" class="sidebar-photo">
+      <img src="media/foto-in-amsterdam.jpeg" alt="Profile photo of Ibrahim Onur Erbil" class="sidebar-photo" width="140" height="140">
       <h1>Ibrahim Onur Erbil</h1>
       <p class="sidebar-title">Designer & Developer</p>
     </div>
@@ -29,6 +36,10 @@
         <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+    <a href="https://github.com/onurrbl" class="sidebar-github" target="_blank" rel="noopener noreferrer" aria-label="Visit GitHub profile">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+      <span>GitHub</span>
+    </a>
   </aside>
 
   <main class="content">
@@ -39,44 +50,143 @@
         <p class="hero-text">I build polished web products with user-friendly interfaces, strong performance, and a focus on compelling visual storytelling.</p>
         <div class="hero-actions">
           <a href="#projects" class="primary-btn">See Projects</a>
-          <a href="#contact" class="secondary-btn">Contact Me</a>
+          <a href="mailto:onurer.bil12@gmail.com" class="secondary-btn">Contact Me</a>
         </div>
       </div>
     </section>
 
     <section id="about" class="section about-section">
+      <p class="section-label">About</p>
       <h2>About Me</h2>
       <p>I'm a junior front-end developer who turns ideas into responsive websites and web apps. I specialize in React.js, Next.js, CSS and thoughtful UI design.</p>
-    </section>
 
-    <section id="experience" class="section experience-section">
-      <h2>Experience</h2>
-      <div class="cards-grid">
-        <article class="card">
-          <h3>Web Development</h3>
-          <p>Building modern websites with HTML, CSS, and JavaScript for fast, accessible experiences.</p>
-        </article>
-        <article class="card">
-          <h3>UI Design</h3>
-          <p>Designing clean interfaces, brand-driven layouts, and micro-interactions that elevate user flow.</p>
-        </article>
-        <article class="card">
-          <h3>Customer Relationship Specialist</h3>
-          <p>Fill here!!!!</p>
-        </article><article class="card">
-          <h3>Frontend Developer</h3>
-          <p>Fill here!!!!</p>
-        </article>
-
+      <h3 class="about-subheading">Tech Stack</h3>
+      <div class="tech-stack">
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt=""></div>
+          <span>JavaScript</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt=""></div>
+          <span>TypeScript</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt=""></div>
+          <span>Python</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" alt=""></div>
+          <span>Vue.js</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt=""></div>
+          <span>React</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt=""></div>
+          <span>Redux</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt=""></div>
+          <span>Next.js</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt=""></div>
+          <span>HTML5</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt=""></div>
+          <span>CSS3</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt=""></div>
+          <span>Bootstrap</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt=""></div>
+          <span>Node.js</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap tech-icon-wrap--dark"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt=""></div>
+          <span>Express</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt=""></div>
+          <span>MongoDB</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt=""></div>
+          <span>MySQL</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt=""></div>
+          <span>Django</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/webpack/webpack-original.svg" alt=""></div>
+          <span>Webpack</span>
+        </div>
+        <div class="tech-item">
+          <div class="tech-icon-wrap"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt=""></div>
+          <span>Git</span>
+        </div>
       </div>
     </section>
 
-    <section class="section">
+    <section id="experience" class="section experience-section">
+      <p class="section-label">Career</p>
       <h2>Experience</h2>
-      <p>Tm Marketing</p>
-      <p>-</p>
-      <p>Customer Relationship Management Specialist</p><span>-</span> <p>2023-2024</p>
+      <p class="section-intro">A mix of development, design, and client-facing work — building digital products while keeping communication clear and user-focused.</p>
 
+      <div class="experience-skills">
+        <article class="experience-skill-card">
+          <div class="experience-skill-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
+          <h3>Web Development</h3>
+          <p>Building modern websites with HTML, CSS, and JavaScript for fast, accessible experiences.</p>
+        </article>
+        <article class="experience-skill-card">
+          <div class="experience-skill-icon"><i class="fa-solid fa-palette" aria-hidden="true"></i></div>
+          <h3>UI Design</h3>
+          <p>Designing clean interfaces, brand-driven layouts, and micro-interactions that elevate user flow.</p>
+        </article>
+        <article class="experience-skill-card">
+          <div class="experience-skill-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></div>
+          <h3>Customer Relationship</h3>
+          <p>Managing client relationships, resolving inquiries, and maintaining strong communication across teams.</p>
+        </article>
+        <article class="experience-skill-card">
+          <div class="experience-skill-icon"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i></div>
+          <h3>Frontend Development</h3>
+          <p>Translating designs into responsive interfaces with React, component-driven architecture, and polished UX.</p>
+        </article>
+      </div>
+
+      <h3 class="experience-subheading">Work History</h3>
+      <div class="experience-timeline">
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2024 – 2025</span>
+              <span class="timeline-badge">Latest</span>
+            </div>
+            <h4>Frontend Developer</h4>
+            <p class="timeline-company">Tm Marketing</p>
+            <p class="timeline-description">Developed and maintained client-facing web interfaces, collaborated on UI improvements, and delivered responsive front-end solutions across marketing projects.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <div class="timeline-marker" aria-hidden="true"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 – 2024</span>
+            </div>
+            <h4>Customer Relationship Management Specialist</h4>
+            <p class="timeline-company">Tm Marketing</p>
+            <p class="timeline-description">Supported customer communication workflows, handled client follow-ups, and helped maintain long-term relationships while coordinating with internal teams.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section id="projects" class="section projects-section">
@@ -88,7 +198,7 @@
             <span class="project-tag">Django</span>
           </div>
           <div class="img-wrapper">
-            <img class="project_image" src="media/image.png" alt="Full Stack E-commerce Website screenshot">
+            <img class="project_image" src="media/image.png" alt="Full Stack E-commerce Website screenshot" loading="lazy" decoding="async">
           </div>
           <div class="project-card-body">
             <h3>Full Stack E-commerce Website</h3>
@@ -104,7 +214,7 @@
             <span class="project-tag">Node.js</span>
           </div>
           <div class="img-wrapper">
-            <img class="project_image" src="media/mern_stack_screenshot.png" alt="Filmlog app screenshot">
+            <img class="project_image" src="media/mern_stack_screenshot.png" alt="Filmlog app screenshot" loading="lazy" decoding="async">
           </div>
           <div class="project-card-body">
             <h3>Filmlog</h3>
@@ -118,7 +228,7 @@
     <section id="contact" class="section contact-section">
       <h2>Contact</h2>
       <p>Want to work together or have a project idea? Send a message and let's talk.</p>
-      <a href="mailto:hello@example.com" class="primary-btn">Email Me</a>
+      <a href="mailto:onurer.bil12@gmail.com" class="primary-btn">Email Me</a>
     </section>
   </main>
 

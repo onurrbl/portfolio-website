@@ -30,6 +30,10 @@ const projects = {
       'The frontend is built with React and React Redux for predictable state management across pages like the homepage, film listings, and user-specific collections. Webpack handles bundling and development workflow, while Express and Node.js power the REST API.',
       'MongoDB stores user accounts, film data, ratings, and watchlist entries. The app emphasizes discoverability, clean card-based layouts, and a polished hero section that communicates the product purpose at a glance.',
     ],
+    link: {
+      url: 'https://mern-stack-letterboxd-clone-app-xi.vercel.app/',
+      label: 'View live demo',
+    },
     screenshots: [
       {
         src: 'media/mern_stack_screenshot.png',
@@ -60,10 +64,16 @@ function renderStack(stack) {
     .join('');
 }
 
-function renderDescription(paragraphs) {
-  modalDescription.innerHTML = paragraphs
+function renderDescription(project) {
+  const paragraphs = project.description
     .map((paragraph) => `<p>${paragraph}</p>`)
     .join('');
+
+  const linkHtml = project.link
+    ? `<p class="project-modal-link"><a href="${project.link.url}" target="_blank" rel="noopener noreferrer">${project.link.label}</a></p>`
+    : '';
+
+  modalDescription.innerHTML = paragraphs + linkHtml;
 }
 
 function renderGallery(screenshots) {
@@ -84,7 +94,7 @@ function openProjectModal(projectId) {
 
   modalTitle.textContent = project.title;
   renderStack(project.stack);
-  renderDescription(project.description);
+  renderDescription(project);
   renderGallery(project.screenshots);
 
   modal.classList.add('is-open');
